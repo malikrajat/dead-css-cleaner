@@ -20,6 +20,10 @@ The project follows [Semantic Versioning](https://semver.org/) and the
 - **Visual user guide.** `doc/USER-GUIDE.md` walks through installation, running the analysis,
   exporting the log and sending it, with 1280x800 screenshots. The editable HTML sources and the
   exported PNGs live in `doc/screenshots/`.
+- **GitHub Sponsor button in the editor.** A heart **Sponsor** item in the status bar and a heart
+  button in the **Dead CSS by component** view title open
+  `https://github.com/sponsors/malikrajat`, and **Dead CSS Cleaner: Sponsor on GitHub** is
+  available from the Command Palette. The README also includes a sponsor badge and footer link.
 
 ## [2.1.0] - 2026-11-03
 

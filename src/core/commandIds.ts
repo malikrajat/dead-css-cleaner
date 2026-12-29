@@ -4,3 +4,4 @@
  */
 export const DOWNLOAD_DIAGNOSTICS_COMMAND = 'unusedCssDetector.downloadDiagnostics';
 export const EXPORT_LOGS_COMMAND = 'unusedCssDetector.exportLogs';
+export const SPONSOR_COMMAND = 'unusedCssDetector.sponsor';

@@ -268,6 +268,12 @@
         "title": "%command.ignoreDeadSelector.title%",
         "category": "%command.category%",
         "icon": "$(mute)"
+      },
+      {
+        "command": "unusedCssDetector.sponsor",
+        "title": "%command.sponsor.title%",
+        "category": "%command.category%",
+        "icon": "$(heart)"
       }
     ],
     "keybindings": [
@@ -353,6 +359,9 @@
         {
           "command": "unusedCssDetector.ignoreDeadSelector",
           "when": "false"
+        },
+        {
+          "command": "unusedCssDetector.sponsor"
         }
       ],
       "editor/title": [
@@ -401,6 +410,11 @@
           "command": "unusedCssDetector.exportLogs",
           "when": "view == deadCssCleaner.deadSelectors",
           "group": "navigation@4"
+        },
+        {
+          "command": "unusedCssDetector.sponsor",
+          "when": "view == deadCssCleaner.deadSelectors",
+          "group": "navigation@5"
         }
       ],
       "view/item/context": [

@@ -10,6 +10,7 @@ import { DeadCssTreeProvider, deadCssListForClipboard } from './features/deadCss
 import { DeadCssHoverProvider } from './features/hoverProvider';
 import { initializeLogFile, registerLogExportCommand } from './features/logFile';
 import { exportReport } from './features/report';
+import { registerSponsor } from './features/sponsor';
 import { registerDiagnosticsCommand } from './features/supportBundle';
 import { ExtensionState } from './state';
 
@@ -24,6 +25,7 @@ export function activate(context: vscode.ExtensionContext): void {
     // Start the single-file log before anything else can fail.
     initializeLogFile(context);
     registerLogExportCommand(context);
+    registerSponsor(context);
     registerErrorReporting(context);
     installCrashHandlers(context);
 

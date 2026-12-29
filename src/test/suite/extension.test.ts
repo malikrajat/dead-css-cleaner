@@ -22,6 +22,7 @@ const EXPECTED_COMMANDS = [
     'unusedCssDetector.revealDeadSelector',
     'unusedCssDetector.removeDeadSelector',
     'unusedCssDetector.ignoreDeadSelector',
+    'unusedCssDetector.sponsor',
 ];
 
 function wait(ms: number): Promise<void> {

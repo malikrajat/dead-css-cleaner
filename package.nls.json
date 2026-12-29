@@ -23,6 +23,7 @@
   "command.revealDeadSelector.title": "Reveal Dead Selector",
   "command.removeDeadSelector.title": "Remove This Dead Selector",
   "command.ignoreDeadSelector.title": "Ignore This Dead Selector",
+  "command.sponsor.title": "Sponsor on GitHub",
   "view.container.title": "Dead CSS Cleaner",
   "view.deadSelectors.name": "Dead CSS by component",
   "configuration.title": "Dead CSS Cleaner",
